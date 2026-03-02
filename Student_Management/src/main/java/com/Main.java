@@ -31,7 +31,7 @@ public class Main {
 				student.remove_student();
 				break;
 			case 5:
-			    System.out.println("Exiting program...");
+			    System.out.println("Exiting program");
 			    running = false;
 			    break;
 			default:
@@ -40,3 +40,4 @@ public class Main {
 		}
 	}
 }
+
