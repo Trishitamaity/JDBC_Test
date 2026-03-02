@@ -8,7 +8,8 @@ public class Main {
 	public static void main(String[] args) throws InvalidStudentDataException {
 		MySQLStudentDAO student = new MySQLStudentDAO();
 		Scanner sc = new Scanner(System.in);
-		while(true) {
+		boolean running = true;
+		while(running) {
 			System.out.println("1. Add student");
 			System.out.println("2. View student");
 			System.out.println("3. Update student");
@@ -29,6 +30,12 @@ public class Main {
 			case 4:
 				student.remove_student();
 				break;
+			case 5:
+			    System.out.println("Exiting program...");
+			    running = false;
+			    break;
+			default:
+				System.out.println("Invalid choice");
 			}	
 		}
 	}
